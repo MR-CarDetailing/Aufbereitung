@@ -404,10 +404,22 @@ section { padding: 96px 0; }
 .price-note-list { list-style: none; padding: 0; margin: 6px 0 0; font-size: 0.82rem; color: var(--fg-faint); }
 .price-note-list li { position: relative; padding-left: 14px; line-height: 1.5; }
 .price-note-list li::before { content: "•"; position: absolute; left: 0; color: var(--brand-blue-light); }
+.ideal-for { display: block; font-size: 0.78rem; font-style: italic; color: var(--fg-faint); margin-top: 2px; }
 
 .price-table-compare tbody tr { vertical-align: top; }
-.price-table-compare tbody tr:nth-child(2) .price-note-list { min-height: 60px; }
-.price-table-compare tbody tr:nth-child(3) .price-note-list { min-height: 100px; }
+.price-table-compare tbody tr:nth-child(2) .price-note-list { min-height: 118.125px; }
+.price-table-compare tbody tr:nth-child(3) .price-note-list { min-height: 177.1875px; }
+/* Außen-Tabelle hat keine "Ideal für"-Zeile wie die Innenraum-Tabelle, daher etwas mehr Ausgleich */
+.price-table-aussen tbody tr:nth-child(2) .price-note-list { min-height: 158.8125px; }
+.price-table-aussen tbody tr:nth-child(3) .price-note-list { min-height: 217.875px; }
+
+@media (max-width: 860px) {
+  /* Tabellen stehen untereinander statt nebeneinander – kein Höhenausgleich nötig */
+  .price-table-compare tbody tr:nth-child(2) .price-note-list,
+  .price-table-compare tbody tr:nth-child(3) .price-note-list {
+    min-height: 0;
+  }
+}
 
 .price-block { align-self: start; }
 
