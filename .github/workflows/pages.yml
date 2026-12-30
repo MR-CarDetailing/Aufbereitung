@@ -28,6 +28,7 @@ jobs:
         run: |
           mkdir -p dist
           cp *.html dist/
+          cp robots.txt sitemap.xml dist/
           cp -r assets dist/
 
       - name: Setup Pages
