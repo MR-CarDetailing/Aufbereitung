@@ -11,7 +11,7 @@ error_reporting(E_ALL);
 // Fehlermeldung im Formular an. Danach immer wieder auf false zurücksetzen!
 const DEBUG_MODE = false;
 
-$recipient = 'm.reinhard01@web.de';
+$recipient = 'mr-cardetailing@web.de';
 
 function respond(bool $success, string $message, int $status = 200): void {
     http_response_code($status);
